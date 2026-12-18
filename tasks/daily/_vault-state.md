@@ -1,5 +1,5 @@
 <!-- source: obsidian-tasks-sync/todo/タスクリスト — 2026-12-18.md -->
-<!-- synced: 2026-12-18T19:44:08Z -->
+<!-- synced: 2026-12-18T23:07:08Z (read directly by cloud run) -->
 
 ✅ チェックリスト（完了したらチェックを入れる）
 
