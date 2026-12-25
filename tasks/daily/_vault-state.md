@@ -1,5 +1,5 @@
 <!-- source: obsidian-tasks-sync/todo/タスクリスト — 2026-12-25.md -->
-<!-- synced: 2026-12-25T20:31:09Z -->
+<!-- synced: 2026-12-25T23:07:07Z (read directly by cloud run) -->
 
 > 作成: 2026-12-25（金）08:09 JST（クラウド自動実行）
 
