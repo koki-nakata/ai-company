@@ -1,5 +1,6 @@
 <!-- source: obsidian-tasks-sync/todo/タスクリスト — 2026-12-27.md -->
-<!-- synced: 2026-12-27T19:41:42Z -->
+<!-- synced: 2026-12-28T23:07:04Z (read directly by cloud run) -->
+<!-- note: 2026-12-29 run used this 2026-12-27 note as carry-over baseline because no 2026-12-28 note exists in obsidian-tasks-sync/todo. Cross-checked against the 2026-12-28 08:12 JST notification email (same task counts: 🔴6/🟡13/🟢5), so no content was lost in the gap. See tasks/daily/2026-12-29.md for the resulting list. -->
 
 > 作成: 2026-12-27（日）08:10 JST（クラウド自動実行）
 
